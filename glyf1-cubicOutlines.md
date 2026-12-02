@@ -1,5 +1,6 @@
 > [!WARNING]
 > **OBSOLETE:** This proposal is obsolete and is retained for historical reference only. Do not use it as a current specification.
+> For the official standard, consult [ISO/IEC 14496-22 (Open Font Format)](https://www.iso.org/standard/14496-22).
 
 # `glyf`—Glyf Data Table Format 1: Cubic-Bezier Outlines
 
