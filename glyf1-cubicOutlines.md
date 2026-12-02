@@ -1,3 +1,6 @@
+> [!WARNING]
+> **OBSOLETE:** This proposal is obsolete and is retained for historical reference only. Do not use it as a current specification.
+
 # `glyf`—Glyf Data Table Format 1: Cubic-Bezier Outlines
 
 The glyf data table ([`glyf`](https://docs.microsoft.com/en-us/typography/opentype/spec/glyf)) stores the glyph outline data.  The format number for this table is stored in the [`head`](https://docs.microsoft.com/en-us/typography/opentype/spec/head) table's `glyphDataFormat` field.  The only currently defined format of the `glyf` table is format 0. We propose format 1 of the `glyf` table to add multiple features. See full [proposal](glyf1.md) for all features. In this proposal we cover: _Cubic-Bezier Outlines_.

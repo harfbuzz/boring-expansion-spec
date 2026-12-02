@@ -1,3 +1,6 @@
+> [!WARNING]
+> **OBSOLETE:** This proposal is obsolete and is retained for historical reference only. Do not use it as a current specification.
+
 # Beyond 64K
 
 This proposal enables fonts that have more than 65,535 glyphs.
