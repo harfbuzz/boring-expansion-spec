@@ -1,3 +1,6 @@
+> [!NOTE]
+> This proposal is intended to match [ISO/IEC 14496-22 (Open Font Format)](https://www.iso.org/standard/14496-22). Consult the standard as the authoritative reference; if there are any differences, the standard takes precedence.
+
 # `avar`—Axis Variations Table Version 2
 
 The axis variations table (`avar`) is an optional table used in variable fonts. Version 1 of `avar` modifies aspects of how a design varies for different instances along a particular design-variation axis. It does this by piecewise linear remapping on a per-axis basis, with certain restrictions. See the [OpenType specification](https://docs.microsoft.com/en-us/typography/opentype/spec/avar) for details.

@@ -1,3 +1,6 @@
+> [!NOTE]
+> This proposal is intended to match [ISO/IEC 14496-22 (Open Font Format)](https://www.iso.org/standard/14496-22). Consult the standard as the authoritative reference; if there are any differences, the standard takes precedence.
+
 # `VARC` table: Variable Composites / Components
 
 This table encodes *variable-composite* glyphs in a way that can be combined
